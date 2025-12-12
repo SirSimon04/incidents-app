@@ -63,7 +63,7 @@
   ],
   "role-collections": [
     {
-      "name": "Incidents_GA",
+      "name": "Incidents_GA1",
       "description": "Grant Administrative access to LEP",
       "role-template-references": [
         "$XSAPPNAME.Token_Exchange",

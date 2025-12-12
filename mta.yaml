@@ -155,7 +155,7 @@ resources:
   - name: incidents-build-workzone-service
     parameters:
       config:
-        providerId: ga-${org}-${space}
+        providerId: ga_simon
         exposureId: ga.service
       service-plan: local-entry-point
       service: build-workzone-standard
