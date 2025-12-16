@@ -4,6 +4,7 @@ using { sap.capire.incidents as my } from '../db/schema';
  * Service used by support personell, i.e. the incidents' 'processors'.
  */
 service ProcessorService {
+  @PDF.Printable
   entity Incidents as projection on my.Incidents;
   entity Customers @readonly as projection on my.Customers;
 }
@@ -13,6 +14,7 @@ service ProcessorService {
  */
 service AdminService {
   entity Customers as projection on my.Customers;
+  @PDF.Printable
   entity Incidents as projection on my.Incidents;
 }
 

@@ -29,6 +29,7 @@ modules:
     requires:
       - name: ga-db
       - name: ga-auth
+      - name: print-service
 
   - name: ga
     type: approuter.nodejs
@@ -75,6 +76,7 @@ modules:
       - name: incidents-build-workzone-service
       - name: ga-auth
       - name: ga-registry
+      - name: print-service
 
     build-parameters:
       builder: npm-ci
@@ -152,6 +154,7 @@ resources:
           onUnSubscriptionAsync: true
           onUpdateDependenciesAsync: true
           callbackTimeoutMillis: 300000 # Increase if your deployments are taking longer than that
+
   - name: incidents-build-workzone-service
     parameters:
       config:
@@ -169,3 +172,8 @@ resources:
       config:
         xsappname: ga-${org}-${space}
         tenant-mode: shared
+  - name: print-service
+    type: org.cloudfoundry.managed-service
+    parameters:
+      service: print
+      service-plan: sender

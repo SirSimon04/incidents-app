@@ -44,6 +44,16 @@ annotate service.Incidents with @(
                 Value : customer_ID,
                 Label : '{i18n>Customer}',
             },
+{
+    $Type : 'UI.DataField',
+    Value : file,
+    Label : 'file',
+},
+{
+    $Type : 'UI.DataField',
+    Value : fileName,
+    Label : 'file',
+},
         ],
     },
     UI.Facets : [

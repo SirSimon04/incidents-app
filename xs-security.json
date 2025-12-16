@@ -12,7 +12,6 @@
       "name": "uaa.user",
       "description": "UAA"
     },
-
     {
       "name": "$XSAPPNAME.Callback",
       "description": "Subscription via SaaS Registry",
@@ -63,7 +62,7 @@
   ],
   "role-collections": [
     {
-      "name": "Incidents_GA1",
+      "name": "Incidents_GA_S",
       "description": "Grant Administrative access to LEP",
       "role-template-references": [
         "$XSAPPNAME.Token_Exchange",

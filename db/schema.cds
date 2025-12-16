@@ -40,6 +40,12 @@ entity Incidents : cuid, managed {
     author    : type of managed:createdBy;
     message   : String;
   };
+  @Common.Label: '{i18n>Summary} '
+  @Core.MediaType: 'application/pdf'
+  @Core.ContentDisposition: fileName
+  file : LargeBinary ;
+  @Common.Label: '{i18n>Summary} '
+  fileName : String;
 }
 
 entity Status : CodeList {

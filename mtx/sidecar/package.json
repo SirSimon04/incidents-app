@@ -2,6 +2,7 @@
   "name": "incidents-mtx",
   "dependencies": {
     "@cap-js/hana": "^2",
+    "@cap-js/print": "0.1.0",
     "@sap/cds": "^9",
     "@sap/cds-mtxs": "^3",
     "@sap/xssec": "^4",
@@ -26,7 +27,16 @@
         "subscriptionDependency": {
           "uaa": "xsappname"
         }
-      }
+      },
+      "print-service": {
+        "vcap": {
+          "label": "print"
+        },
+        "subscriptionDependency": {
+          "uaa": "xsappname"
+        }
+      },
+      "destinations": false
     }
   }
 }
